@@ -1,0 +1,12 @@
+[package]
+name = "linux_override_dns_resolver"
+version = "0.0.1"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+libc = "0.2.174"
+trust-dns-client = "0.23.2"
+trust-dns-proto = "0.23.2"
